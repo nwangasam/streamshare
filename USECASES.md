@@ -1,4 +1,4 @@
-# Subscription Sharing Platform: Bounded Contexts and Use Cases
+# Streamshare - Subscription Sharing Platform: Bounded Contexts and Use Cases
 
 ## Overview
 This platform enables sharing and monetizing unused subscription slots for YouTube Premium, Spotify Premium, and Netflix Premium, with a focus on African accessibility (e.g., mobile money, USSD) and scalability. Below are the bounded contexts, each with at least 15 use cases (most to least important), including cross-context interactions via calls, published events, and triggered use cases.
